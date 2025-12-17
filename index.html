@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Temperature Converter</title>
+    <meta name="description" content="Simple, premium temperature converter.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <meta name="theme-color" content="#1a1a2e">
+</head>
+
+<body>
+    <div class="app-background">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+    </div>
+
+    <main class="converter-card" id="main-card">
+        <header>
+            <h1>Converter</h1>
+            <p>Celsius &harr; Fahrenheit</p>
+        </header>
+
+        <div class="input-group">
+            <label for="celsius">Celsius</label>
+            <div class="input-wrapper">
+                <input type="number" id="celsius" placeholder="0" inputmode="decimal">
+                <span class="unit">°C</span>
+            </div>
+        </div>
+
+        <div class="divider">
+            <span class="arrow-icon">⇅</span>
+        </div>
+
+        <div class="input-group">
+            <label for="fahrenheit">Fahrenheit</label>
+            <div class="input-wrapper">
+                <input type="number" id="fahrenheit" placeholder="32" inputmode="decimal">
+                <span class="unit">°F</span>
+            </div>
+        </div>
+
+        <button id="reset-btn" class="reset-btn">Reset</button>
+        <p class="footer-credit">Made by Peter S. and Antigravity</p>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js')
+                .then(reg => console.log('SW registered'))
+                .catch(err => console.log('SW failed', err));
+        }
+    </script>
+</body>
+
+</html>

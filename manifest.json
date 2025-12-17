@@ -1,0 +1,16 @@
+{
+  "name": "Temperature Converter",
+  "short_name": "TempConv",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f0f1a",
+  "theme_color": "#1a1a2e",
+  "description": "Premium offline-capable temperature converter.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1684/1684375.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
